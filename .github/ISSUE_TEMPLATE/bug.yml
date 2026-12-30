@@ -1,0 +1,11 @@
+name: What's bugging you?
+description: Drop a bug in the jar on my profile.
+title: "A bug for the jar"
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's bugging you?
+      description: One or two lines is enough. This is public, so leave out names, passwords and anything private.
+    validations:
+      required: true
